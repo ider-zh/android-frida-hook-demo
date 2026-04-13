@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.venv/
+!.venv/bin/activate*
+
+# uv
+uv.lock
+
+# Android / Gradle
+*.class
+*.log
+*.apk
+*.aab
+*.dex
+*.jar
+*.pro
+*.pidb
+*.scc
+*.so
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frida
+frida-server
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Debug
+*.hprof
